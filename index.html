@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browse the 2025 and 2026 Asian Undergraduate Symposium student project archive.">
+<title>AUS Project Archive · 2025–2026</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1456'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-size='23' font-family='sans-serif' font-weight='bold' fill='%23ffe455'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="projects.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="shell topbar">
+    <a class="brand" href="#" aria-label="AUS Project Archive home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>AUS <b>PROJECT ARCHIVE</b></span></a>
+    <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About this archive</a><a href="https://aus-summer.nus.edu.sg/">AUS website</a></nav>
+  </div>
+</header>
+<main id="content">
+  <div id="home">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="shell hero-content">
+        <p class="eyebrow">Asian Undergraduate Symposium · 2025–2026</p>
+        <h1 id="page-title">Funded Project Archive</h1>
+
+        <p class="intro">See how past AUS teams approached community challenges and find ideas for your own project.</p>
+      </div>
+    </section>
+    <div class="archive-stats shell" aria-label="Archive coverage">
+      <span><strong>20</strong> projects featured</span><span>Project information through <strong>5 December 2026</strong></span>
+    </div>
+    <section id="projects" class="shell directory" aria-labelledby="directory-title">
+      <div class="directory-head"><div><h2 id="directory-title">Explore projects</h2><p>Search by project, location, or keyword.</p></div></div>
+      <form id="filters" role="search">
+        <label for="search" class="sr-only">Search project records</label>
+        <div class="search"><i aria-hidden="true"></i><input type="search" id="search" placeholder="Try “education” or “Philippines”" autocomplete="off"></div>
+        <fieldset><legend class="sr-only">Cohort year</legend><label><input type="radio" name="year" value="" checked><span>All years</span></label><label><input type="radio" name="year" value="2026"><span>2026</span></label><label><input type="radio" name="year" value="2025"><span>2025</span></label></fieldset>
+      </form>
+      <p id="count" role="status"></p>
+      <div id="cards"></div>
+    </section>
+    <section class="resource-band" id="about" aria-labelledby="about-title">
+      <div class="shell">
+        <h2 id="about-title">About this archive</h2>
+        <p>Explore the challenges, approaches and public updates shared by past AUS project teams. This archive is for participants looking back on their projects and students preparing their own.</p>
+      </div>
+    </section>
+  </div>
+  <section class="shell detail" id="detail" hidden></section>
+  <noscript><p class="shell">Enable JavaScript to browse and search the project archive.</p></noscript>
+</main>
+<footer><div class="shell footer"><span>A student-led initiative to document and showcase projects from the Asian Undergraduate Symposium (AUS).</span><a href="https://aus-summer.nus.edu.sg/">AUS official website</a></div></footer>
+</body>
+</html>
