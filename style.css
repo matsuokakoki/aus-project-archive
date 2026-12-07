@@ -27,11 +27,8 @@ a:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid
 
 .topbar { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: flex; align-items: center; gap: 9px; text-decoration: none; font-weight: 700; color: var(--navy); }
+.brand-logo { display: block; flex: none; object-fit: contain; }
 .brand b { font-size: .75rem; font-weight: 650; border-left: 1px solid var(--line); padding-left: 9px; margin-left: 5px; }
-.mark { width: 25px; height: 25px; display: flex; justify-content: center; gap: 2px; align-items: flex-end; padding-bottom: 5px; border: 1px solid var(--navy); border-radius: 3px; }
-.mark i { width: 3px; background: var(--navy); height: 7px; transform: skew(-18deg); }
-.mark i:nth-child(2) { height: 13px; }
-.mark i:last-child { height: 10px; background: var(--orange); }
 nav { display: flex; align-items: center; gap: 24px; }
 nav a { font-size: .88rem; text-decoration: none; font-weight: 550; }
 nav a:hover { text-decoration: underline; }
